@@ -101,26 +101,6 @@ title: Home
       </div>
     </div>
 
-    <!-- Project Card 1 -->
-    <div class="project-card">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e1b4b 0%, #311042 100%);">
-        <div class="project-icon"><i class="fa-solid fa-blog"></i></div>
-      </div>
-      <div class="project-card-content">
-        <div class="project-tags">
-          <span>Jekyll</span>
-          <span>Liquid</span>
-          <span>CSS3</span>
-        </div>
-        <h3 class="project-title">My Personal Git Blog</h3>
-        <p class="project-desc">A premium, high-performance developer portfolio and TIL blog customized with glassmorphism and modern fluid animations.</p>
-        <div class="project-links">
-          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
-          <a href="#" class="live-demo"><i class="fa-solid fa-globe"></i> Live Demo</a>
-        </div>
-      </div>
-    </div>
-
     <!-- Project Card 4 -->
     <div class="project-card">
       <div class="project-card-image" style="background-image: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);">
@@ -138,26 +118,6 @@ title: Home
         <div class="project-links">
           <a href="https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
           <a href="https://velog.io/@codnjs623/TIL63-ktcyg9ka" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-blog"></i> TIL</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project Card 2 -->
-    <div class="project-card">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #022c22 0%, #064e3b 100%);">
-        <div class="project-icon"><i class="fa-solid fa-square-poll-vertical"></i></div>
-      </div>
-      <div class="project-card-content">
-        <div class="project-tags">
-          <span>React</span>
-          <span>Node.js</span>
-          <span>MongoDB</span>
-        </div>
-        <h3 class="project-title">Task Management Dashboard</h3>
-        <p class="project-desc">A Kanban-style task management app with multi-workspace support, real-time sync, and rich drag-and-drop interactions.</p>
-        <div class="project-links">
-          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
-          <a href="#" class="live-demo"><i class="fa-solid fa-globe"></i> Live Demo</a>
         </div>
       </div>
     </div>
