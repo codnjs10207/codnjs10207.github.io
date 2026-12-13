@@ -11,11 +11,13 @@ title: Dead Hospital 상세
   <div class="project-header" style="margin-bottom: 2.5rem;">
     <div style="font-size: 0.9rem; color: var(--accent-secondary); font-weight: 600; margin-bottom: 0.5rem;">2026.09</div>
     <h1 style="font-size: 2.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1rem;">Dead Hospital: Code Exit</h1>
-    <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.6;">병원 배경의 서바이벌 호러 FPS. 캐릭터 클래스, 입력, 인벤토리, 모듈화된 전투 로직(UCombatComponent) 구현. 2026년 9월 28일 최종 플레이테스트 완료.</p>
+    <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.6;">폐쇄 병동에서 좀비를 피해 퍼즐을 풀고 카드키를 모아 탈출하는 서바이벌 호러 FPS</p>
     
     <div class="project-tags" style="display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap;">
       <span>Unreal Engine 5.4</span>
       <span>C++</span>
+      <span>Blueprint</span>
+      <span>Git/GitHub</span>
       <span>Horror FPS</span>
       <span>Survival</span>
     </div>
@@ -34,7 +36,7 @@ title: Dead Hospital 상세
       <i class="fa-solid fa-user-gear text-gradient-icon"></i> 맡은 역할
     </h2>
     <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; background: var(--bg-card); padding: 1.25rem; border-radius: 12px; border: 1px solid var(--border-color);">
-      (작성 예정) C++ 코어 로직 담당, 에셋 관리 및 마일스톤 일정 조율
+      C++ 코어 로직 담당. 캐릭터, 전투, 인벤토리를 구현했고 에셋 선정과 관리에도 참여했습니다.
     </p>
   </div>
 
@@ -45,9 +47,9 @@ title: Dead Hospital 상세
     </h2>
     <ul style="display: flex; flex-direction: column; gap: 1rem; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.6; font-size: 1.05rem;">
       <li><strong>캐릭터 클래스</strong>: ASpartaCharacter 구현 및 입력 바인딩</li>
+      <li><strong>전투 컴포넌트</strong>: UCombatComponent: 무기 데이터(FWeaponData)를 TMap으로 관리, 공격/피격 처리, 재장전, 재장전 취소, 사망 처리</li>
       <li><strong>인벤토리 시스템</strong>: 아이템 관리 및 장착 시스템 구축</li>
-      <li><strong>전투 시스템</strong>: 모듈화된 전투 로직(UCombatComponent) 및 전술 권총 M12-옵서버 구현</li>
-      <li><strong>최적화 및 일정</strong>: 무료 리소스 활용 최적화 및 최종 플레이테스트 완료 (2026.09.28)</li>
+      <li><strong>전술 권총</strong>: M12-옵서버 모델 및 기능 구현</li>
     </ul>
   </div>
 
@@ -58,11 +60,26 @@ title: Dead Hospital 상세
     </h2>
     
     <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-      <!-- 문제 1 (예시) -->
+      <!-- 문제 1 -->
       <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.5rem;">
-        <h3 style="color: var(--accent-secondary); margin-top: 0; margin-bottom: 0.75rem; font-size: 1.15rem;">추후 작성 예정</h3>
-        <p style="margin: 0 0 0.5rem 0; color: var(--text-primary);"><strong>원인:</strong> -</p>
-        <p style="margin: 0; color: var(--text-secondary);"><strong>해결:</strong> -</p>
+        <h3 style="color: var(--accent-secondary); margin-top: 0; margin-bottom: 0.75rem; font-size: 1.15rem;">아이템 파트와의 연동</h3>
+        <p style="margin: 0 0 0.5rem 0; color: var(--text-primary);"><strong>문제:</strong> 아이템 담당 팀원이 탄약 수량과 재장전 함수의 위치, 인벤토리와의 관계를 물어봤습니다.</p>
+        <p style="margin: 0; color: var(--text-secondary);"><strong>해결:</strong> 무기 데이터 구조, 현재 탄약 조회 함수, 재장전 관련 함수, 탄약 변경 델리게이트, 전투 컴포넌트가 인벤토리를 직접 참조하지 않는 구조를 정리해서 전달했습니다.</p>
+      </div>
+
+      <!-- 문제 2 -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.5rem;">
+        <h3 style="color: var(--accent-secondary); margin-top: 0; margin-bottom: 0.75rem; font-size: 1.15rem;">블루프린트 컴파일 에러</h3>
+        <p style="margin: 0 0 0.5rem 0; color: var(--text-primary);"><strong>문제:</strong> 플레이할 때 외부 에셋 블루프린트 5개에서 컴파일 에러가 났습니다.</p>
+        <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary);"><strong>원인:</strong> 에셋을 가져오면서 클래스 참조가 끊어진 것으로 보였습니다.</p>
+        <p style="margin: 0; color: var(--text-secondary);"><strong>해결:</strong> 에러 노드를 찾아 새로고침하고 핀을 다시 연결해 컴파일을 복구했습니다.</p>
+      </div>
+
+      <!-- 문제 3 -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.5rem;">
+        <h3 style="color: var(--accent-secondary); margin-top: 0; margin-bottom: 0.75rem; font-size: 1.15rem;">에셋 임포트 꼬임 방지</h3>
+        <p style="margin: 0 0 0.5rem 0; color: var(--text-primary);"><strong>문제:</strong> 에셋을 가져올 때 파일이 빠지거나 메타데이터가 꼬일 수 있었습니다.</p>
+        <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary);"><strong>해결:</strong> 각자 맡은 에셋을 zip으로 묶어 공유 드라이브에 올리는 규칙을 정했습니다.</p>
       </div>
     </div>
   </div>
