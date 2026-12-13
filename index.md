@@ -74,7 +74,7 @@ title: Home
   </div>
 </section>
 
-<section class="recent-projects-section">
+<section id="projects" class="recent-projects-section">
   <div class="section-header">
     <h2 class="section-title"><i class="fa-solid fa-laptop-code text-gradient-icon"></i> Recent Projects</h2>
     <a href="https://github.com/codnjs10207" target="_blank" rel="noopener noreferrer" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
