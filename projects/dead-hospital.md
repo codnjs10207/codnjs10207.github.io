@@ -23,11 +23,17 @@ title: Dead Hospital 상세
     </div>
   </div>
 
-  <!-- 영상 또는 GIF 자리 -->
-  <div style="background: var(--bg-card); border: 1px dashed var(--border-color); border-radius: 16px; height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 3rem; color: var(--text-muted);">
-    <i class="fa-solid fa-film" style="font-size: 3rem; margin-bottom: 1rem;"></i>
-    <p style="margin: 0; font-weight: 600;">게임 플레이 영상 또는 GIF 영역</p>
-    <p style="font-size: 0.85rem; margin-top: 0.3rem;">(추후 등록 예정)</p>
+  <!-- 썸네일 이미지 영역 -->
+  <div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; margin-bottom: 3rem; border: 1px solid var(--border-color); box-shadow: var(--shadow-md);">
+    <img src="{{ '/assets/images/deadhospital.png' | relative_url }}" alt="Dead Hospital: Code Exit" style="width: 100%; height: 100%; object-fit: cover;">
+  </div>
+
+  <!-- 게임 플레이 영상 또는 GIF 영역 -->
+  <div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; margin-bottom: 3rem; border: 1px solid var(--border-color); background: var(--bg-card); display: flex; align-items: center; justify-content: center; flex-direction: column; position: relative;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1; pointer-events: none;"></div>
+    <i class="fa-solid fa-play-circle" style="font-size: 3rem; color: #fff; margin-bottom: 1rem;"></i>
+    <p style="margin: 0; font-size: 1.1rem; font-weight: 600; color: var(--text-primary);">게임 플레이 영상 (임시)</p>
+    <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem; color: var(--text-secondary);">실제 플레이 영상이 여기에 표시됩니다</p>
   </div>
 
   <!-- 맡은 역할 -->
