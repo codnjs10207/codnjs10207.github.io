@@ -121,6 +121,27 @@ title: Home
       </div>
     </div>
 
+    <!-- Project Card 4 -->
+    <div class="project-card">
+      <div class="project-card-image" style="background-image: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);">
+        <div class="project-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
+      </div>
+      <div class="project-card-content">
+        <div class="project-tags">
+          <span>Unreal Engine</span>
+          <span>C++</span>
+          <span>Horror FPS</span>
+          <span>Survival</span>
+        </div>
+        <h3 class="project-title">Dead Hospital: Code Exit</h3>
+        <p class="project-desc">병원 배경의 서바이벌 호러 FPS. 캐릭터 클래스, 입력, 인벤토리, 모듈화된 전투 로직(UCombatComponent) 구현. 2026년 9월 28일 최종 플레이테스트 완료.</p>
+        <div class="project-links">
+          <a href="https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://velog.io/@codnjs623/TIL63-ktcyg9ka" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-blog"></i> TIL</a>
+        </div>
+      </div>
+    </div>
+
     <!-- Project Card 2 -->
     <div class="project-card">
       <div class="project-card-image" style="background-image: linear-gradient(135deg, #022c22 0%, #064e3b 100%);">
