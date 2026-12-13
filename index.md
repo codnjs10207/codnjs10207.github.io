@@ -77,7 +77,7 @@ title: Home
 <section class="recent-projects-section">
   <div class="section-header">
     <h2 class="section-title"><i class="fa-solid fa-laptop-code text-gradient-icon"></i> Recent Projects</h2>
-    <a href="{{ '/projects/' | relative_url }}" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="https://github.com/codnjs10207" target="_blank" rel="noopener noreferrer" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
   </div>
   <div class="project-grid">
     <!-- Project Card 3 -->
