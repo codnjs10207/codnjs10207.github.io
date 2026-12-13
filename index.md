@@ -130,39 +130,62 @@ title: Home
     <a href="https://velog.io/@codnjs623/posts" target="_blank" rel="noopener noreferrer" class="view-all-link">모든 글 보기 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
   </div>
   
-  <div class="til-card-grid">
-    <!-- TIL Card 1 -->
-    <div class="til-post-card">
-      <div class="til-post-content">
-        <div class="til-post-meta">
-          <span class="til-post-category"><i class="fa-solid fa-server"></i> 백엔드 • Node.js</span>
-          <span class="til-post-date">2026.08.13</span>
-        </div>
-        <h3 class="til-post-title">Node.js 비동기 처리와 이벤트 루프의 이해</h3>
-        <p class="til-post-summary">Node.js의 핵심 구조인 싱글 스레드 논블로킹 I/O 모델과 이를 가능하게 하는 이벤트 루프(Event Loop)의 단계를 깊이 있게 알아봅니다. Call Stack, Callback Queue의 관계와 마이크로태스크 큐의 우선순위를 분석합니다.</p>
-      </div>
-      <div class="til-post-footer">
-        <a href="https://velog.io/@codnjs623/posts" target="_blank" rel="noopener noreferrer" class="til-read-btn">
-          글 읽기 <i class="fa-solid fa-arrow-right"></i>
-        </a>
-      </div>
-    </div>
-
-    <!-- TIL Card 2 -->
-    <div class="til-post-card">
-      <div class="til-post-content">
-        <div class="til-post-meta">
-          <span class="til-post-category"><i class="fa-solid fa-laptop-code"></i> 프론트엔드 • React</span>
-          <span class="til-post-date">2026.08.12</span>
-        </div>
-        <h3 class="til-post-title">React 19 Server Components와 데이터 페칭 최적화</h3>
-        <p class="til-post-summary">React 19에서 정식 도입된 React Server Components(RSC)의 동작 원리를 파헤칩니다. 클라이언트 컴포넌트와의 경계를 설계하고, 서버단 데이터 페칭과 Suspense를 활용하여 번들 사이즈와 로딩 타임을 비약적으로 절감하는 기법을 소개합니다.</p>
-      </div>
-      <div class="til-post-footer">
-        <a href="https://velog.io/@codnjs623/posts" target="_blank" rel="noopener noreferrer" class="til-read-btn">
-          글 읽기 <i class="fa-solid fa-arrow-right"></i>
-        </a>
-      </div>
-    </div>
+  <div id="velog-posts" class="til-card-grid">
+    <!-- 로딩 상태 표시 -->
+    <p style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 2rem;">최신 글을 불러오는 중입니다...</p>
   </div>
 </section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const rssUrl = 'https://api.rss2json.com/v1/api.json?rss_url=https://rss.blog.naver.com/codnjs10207.xml'; // 벨로그는 RSS 지원이 변동적일 수 있어 rss2json을 활용하거나, 이채원님의 벨로그 주소를 직접 타겟팅합니다.
+  // 벨로그 공식 RSS: https://v2.velog.io/rss/@codnjs623
+  const velogRss = 'https://api.rss2json.com/v1/api.json?rss_url=https://v2.velog.io/rss/@codnjs623';
+
+  fetch(velogRss)
+    .then(response => response.json())
+    .then(data => {
+      if (data.status === 'ok') {
+        const postsContainer = document.getElementById('velog-posts');
+        postsContainer.innerHTML = '';
+        
+        // 최근 2개만 추출
+        const items = data.items.slice(0, 2);
+        
+        items.forEach(item => {
+          // 날짜 포맷 (YYYY.MM.DD)
+          const pubDate = new Date(item.pubDate);
+          const formattedDate = `${pubDate.getFullYear()}.${(pubDate.getMonth() + 1).toString().padStart(2, '0')}.${pubDate.getDate().toString().padStart(2, '0')}`;
+          
+          // 설명 요약 (HTML 태그 제거)
+          const tempDiv = document.createElement('div');
+          tempDiv.innerHTML = item.description;
+          const summary = tempDiv.textContent.substring(0, 150) + '...';
+
+          const card = `
+            <div class="til-post-card">
+              <div class="til-post-content">
+                <div class="til-post-meta">
+                  <span class="til-post-category"><i class="fa-solid fa-tag"></i> Velog</span>
+                  <span class="til-post-date">${formattedDate}</span>
+                </div>
+                <h3 class="til-post-title">${item.title}</h3>
+                <p class="til-post-summary">${summary}</p>
+              </div>
+              <div class="til-post-footer">
+                <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="til-read-btn">
+                  글 읽기 <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          `;
+          postsContainer.innerHTML += card;
+        });
+      }
+    })
+    .catch(error => {
+      console.error('Error fetching Velog posts:', error);
+      document.getElementById('velog-posts').innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: var(--text-muted);">글을 불러오지 못했습니다. <a href="https://velog.io/@codnjs623" target="_blank">여기</a>서 직접 확인해 보세요.</p>';
+    });
+});
+</script>
