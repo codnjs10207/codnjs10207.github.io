@@ -80,6 +80,27 @@ title: Home
     <a href="{{ '/projects/' | relative_url }}" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
   </div>
   <div class="project-grid">
+    <!-- Project Card 3 -->
+    <div class="project-card">
+      <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);">
+        <div class="project-icon"><i class="fa-solid fa-gamepad"></i></div>
+      </div>
+      <div class="project-card-content">
+        <div class="project-tags">
+          <span>Unreal Engine</span>
+          <span>C++</span>
+          <span>Steam</span>
+          <span>Multiplayer</span>
+        </div>
+        <h3 class="project-title">GrowUp</h3>
+        <p class="project-desc">숫자 야구 모티브의 멀티플레이 대전 게임. 팀별로 상대를 처치하고 상대 금고 비밀번호를 맞히는 게임 모드 및 서버/로비 로직 개발.</p>
+        <div class="project-links">
+          <a href="https://github.com/NBcampUnrealTrack/10th-Team6-CH4-Project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://velog.io/@codnjs623/TIL93" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-blog"></i> 회고</a>
+        </div>
+      </div>
+    </div>
+
     <!-- Project Card 1 -->
     <div class="project-card">
       <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e1b4b 0%, #311042 100%);">
