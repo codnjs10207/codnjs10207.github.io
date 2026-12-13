@@ -19,8 +19,8 @@ title: Home
         <a href="https://github.com/codnjs10207" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           <i class="fa-brands fa-github"></i> GitHub
         </a>
-        <a href="mailto:{{ site.email }}" class="btn btn-outline">
-          <i class="fa-solid fa-envelope"></i> Email Me
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-envelope"></i> Contact
         </a>
       </div>
     </div>
@@ -154,7 +154,7 @@ title: Home
 <script>
 document.addEventListener('DOMContentLoaded', function() {
   const rssUrl = 'https://api.rss2json.com/v1/api.json?rss_url=https://rss.blog.naver.com/codnjs10207.xml'; // 벨로그는 RSS 지원이 변동적일 수 있어 rss2json을 활용하거나, 이채원님의 벨로그 주소를 직접 타겟팅합니다.
-  // 벨로그 공식 RSS: https://v2.velog.io/rss/@codnjs623
+  // 벨로그 공식 RSS: https://v2.rss2json.com/v1/api.json?rss_url=https://v2.velog.io/rss/@codnjs623
   const velogRss = 'https://api.rss2json.com/v1/api.json?rss_url=https://v2.velog.io/rss/@codnjs623';
 
   fetch(velogRss)
@@ -203,4 +203,45 @@ document.addEventListener('DOMContentLoaded', function() {
       document.getElementById('velog-posts').innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: var(--text-muted);">글을 불러오지 못했습니다. <a href="https://velog.io/@codnjs623" target="_blank">여기</a>서 직접 확인해 보세요.</p>';
     });
 });
+</script>
+
+<section id="contact" class="contact-section">
+  <div class="section-header">
+    <h2 class="section-title"><i class="fa-solid fa-envelope text-gradient-icon"></i> Contact</h2>
+  </div>
+  <form id="contact-form" action="https://formspree.io/f/maejoqoe" method="POST" class="contact-form">
+    <div class="form-group">
+      <input type="text" name="name" placeholder="이름" required>
+    </div>
+    <div class="form-group">
+      <input type="email" name="email" placeholder="이메일" required>
+    </div>
+    <div class="form-group">
+      <textarea name="message" placeholder="내용" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">전송하기</button>
+  </form>
+  <div id="form-message" style="margin-top: 1rem; text-align: center; font-weight: 600;"></div>
+</section>
+
+<script>
+  const contactForm = document.getElementById('contact-form');
+  const formMessage = document.getElementById('form-message');
+  
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const response = await fetch(contactForm.action, {
+      method: contactForm.method,
+      body: new FormData(contactForm),
+      headers: { 'Accept': 'application/json' }
+    });
+    if (response.ok) {
+      formMessage.textContent = '보내졌습니다. 감사합니다.';
+      formMessage.style.color = '#38bdf8';
+      contactForm.reset();
+    } else {
+      formMessage.textContent = '전송에 실패했습니다. 다시 시도해주세요.';
+      formMessage.style.color = '#f43f5e';
+    }
+  });
 </script>
