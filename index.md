@@ -76,48 +76,65 @@ title: Home
 
 <section id="projects" class="recent-projects-section">
   <div class="section-header">
-    <h2 class="section-title"><i class="fa-solid fa-laptop-code text-gradient-icon"></i> Recent Projects</h2>
+    <div>
+      <h2 class="section-title"><i class="fa-solid fa-laptop-code text-gradient-icon"></i> 프로젝트</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin: -1rem 0 0 0;">개인 & 교육 프로젝트</p>
+    </div>
     <a href="https://github.com/codnjs10207" target="_blank" rel="noopener noreferrer" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
   </div>
   <div class="project-grid">
-    <!-- Project Card 3 -->
-    <div class="project-card">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);">
+    <!-- Project 1: GrowUp -->
+    <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team6-CH4-Project', '_blank')" style="cursor: pointer;">
+      <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+        <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.10 - 2026.11</span>
         <div class="project-icon"><i class="fa-solid fa-gamepad"></i></div>
       </div>
       <div class="project-card-content">
         <div class="project-tags">
-          <span>Unreal Engine</span>
-          <span>C++</span>
-          <span>Steam</span>
-          <span>Multiplayer</span>
+          <span>멀티플레이</span>
         </div>
         <h3 class="project-title">GrowUp</h3>
-        <p class="project-desc">숫자 야구 모티브의 멀티플레이 대전 게임. 팀별로 상대를 처치하고 상대 금고 비밀번호를 맞히는 게임 모드 및 서버/로비 로직 개발.</p>
-        <div class="project-links">
+        <p class="project-desc">숫자 야구 모티브의 멀티플레이 대전 게임. 팀별 상대로 처치하고 상대 금고 비밀번호를 맞히는 게임 모드 및 서버/로비 로직 개발.</p>
+        <div class="project-links" onclick="event.stopPropagation();">
           <a href="https://github.com/NBcampUnrealTrack/10th-Team6-CH4-Project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
           <a href="https://velog.io/@codnjs623/TIL93" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-blog"></i> 회고</a>
         </div>
       </div>
     </div>
 
-    <!-- Project Card 4 -->
-    <div class="project-card">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);">
+    <!-- Project 2: Dead Hospital: Code Exit -->
+    <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project', '_blank')" style="cursor: pointer;">
+      <div class="project-card-image" style="background-image: linear-gradient(135deg, #7f1d1d 0%, #ef4444 100%);">
+        <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.09</span>
         <div class="project-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
       </div>
       <div class="project-card-content">
         <div class="project-tags">
-          <span>Unreal Engine</span>
-          <span>C++</span>
-          <span>Horror FPS</span>
-          <span>Survival</span>
+          <span>게임 클라이언트</span>
         </div>
         <h3 class="project-title">Dead Hospital: Code Exit</h3>
-        <p class="project-desc">병원 배경의 서바이벌 호러 FPS. 캐릭터 클래스, 입력, 인벤토리, 모듈화된 전투 로직(UCombatComponent) 구현. 2026년 9월 28일 최종 플레이테스트 완료.</p>
-        <div class="project-links">
+        <p class="project-desc">병원 배경의 서바이벌 호러 FPS. 캐릭터 클래스, 입력, 인벤토리, 모듈화된 전투 로직(UCombatComponent) 구현.</p>
+        <div class="project-links" onclick="event.stopPropagation();">
           <a href="https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
           <a href="https://velog.io/@codnjs623/TIL63-ktcyg9ka" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-blog"></i> TIL</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3: Meowfia -->
+    <div class="project-card" onclick="window.open('https://github.com/codnjs10207', '_blank')" style="cursor: pointer;">
+      <div class="project-card-image" style="background-image: linear-gradient(135deg, #312e81 0%, #8b5cf6 100%);">
+        <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.12 - 진행 중</span>
+        <div class="project-icon"><i class="fa-solid fa-cat"></i></div>
+      </div>
+      <div class="project-card-content">
+        <div class="project-tags">
+          <span>멀티플레이</span>
+        </div>
+        <h3 class="project-title">Meowfia</h3>
+        <p class="project-desc">고양이 마피아 콘셉트의 멀티플레이 게임 프로젝트. 핵심 게임 시스템 및 네트워크 로직 개발 중.</p>
+        <div class="project-links" onclick="event.stopPropagation();">
+          <a href="https://github.com/codnjs10207" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
       </div>
     </div>
