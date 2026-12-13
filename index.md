@@ -124,7 +124,7 @@ title: Home
   </div>
 </section>
 
-<section class="latest-til-section">
+<section id="til" class="latest-til-section">
   <div class="section-header">
     <h2 class="section-title"><i class="fa-solid fa-book-open text-gradient-icon"></i> Latest TIL</h2>
     <a href="https://velog.io/@codnjs623/posts" target="_blank" rel="noopener noreferrer" class="view-all-link">모든 글 보기 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
