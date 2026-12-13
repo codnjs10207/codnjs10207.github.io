@@ -85,9 +85,8 @@ title: Home
   <div class="project-grid">
     <!-- Project 1: GrowUp -->
     <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team6-CH4-Project', '_blank')" style="cursor: pointer;">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+      <div class="project-card-image" style="background-image: url('{{ '/assets/images/growup.png' | relative_url }}'); background-size: cover; background-position: center;">
         <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.10 - 2026.11</span>
-        <div class="project-icon"><i class="fa-solid fa-gamepad"></i></div>
       </div>
       <div class="project-card-content">
         <div class="project-tags">
@@ -104,9 +103,8 @@ title: Home
 
     <!-- Project 2: Dead Hospital: Code Exit -->
     <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project', '_blank')" style="cursor: pointer;">
-      <div class="project-card-image" style="background-image: linear-gradient(135deg, #7f1d1d 0%, #ef4444 100%);">
+      <div class="project-card-image" style="background-image: url('{{ '/assets/images/deadhospital.png' | relative_url }}'); background-size: cover; background-position: center;">
         <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.09</span>
-        <div class="project-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
       </div>
       <div class="project-card-content">
         <div class="project-tags">
