@@ -34,41 +34,41 @@ title: Home
   <h2 class="section-title"><i class="fa-solid fa-layer-group text-gradient-icon"></i> Tech Stack</h2>
   <div class="tech-grid">
     <div class="tech-card">
-      <div class="tech-icon"><i class="fa-brands fa-react"></i></div>
-      <h3>Frontend</h3>
-      <p class="tech-card-desc">Building rich, interactive interfaces with modern frameworks.</p>
+      <div class="tech-icon"><i class="fa-solid fa-gamepad"></i></div>
+      <h3>Game Client</h3>
+      <p class="tech-card-desc">Building gameplay and UI with Unreal Engine.</p>
       <div class="skills-pills">
-        <span>React</span>
-        <span>TypeScript</span>
-        <span>JavaScript (ES6+)</span>
-        <span>HTML5 / CSS3</span>
-        <span>TailwindCSS</span>
+        <span>Unreal Engine 5</span>
+        <span>C++</span>
+        <span>Blueprint</span>
+        <span>UMG</span>
+        <span>Enhanced Input</span>
       </div>
     </div>
     
     <div class="tech-card">
-      <div class="tech-icon"><i class="fa-solid fa-server"></i></div>
-      <h3>Backend</h3>
-      <p class="tech-card-desc">Developing scalable, high-performance APIs and servers.</p>
+      <div class="tech-icon"><i class="fa-solid fa-network-wired"></i></div>
+      <h3>Multiplayer & Server</h3>
+      <p class="tech-card-desc">Designing server-authoritative multiplayer games.</p>
       <div class="skills-pills">
-        <span>Node.js</span>
-        <span>Express</span>
-        <span>Python</span>
-        <span>Django / FastAPI</span>
-        <span>RESTful APIs</span>
+        <span>Replication</span>
+        <span>RPC</span>
+        <span>Listen Server</span>
+        <span>Session</span>
+        <span>Game AI</span>
       </div>
     </div>
     
     <div class="tech-card">
       <div class="tech-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-      <h3>Tools & DevOps</h3>
-      <p class="tech-card-desc">Managing deployments, versioning, and continuous integration.</p>
+      <h3>Tools & Workflow</h3>
+      <p class="tech-card-desc">Managing code, schedules, and documentation.</p>
       <div class="skills-pills">
         <span>Git & GitHub</span>
-        <span>Docker</span>
-        <span>PostgreSQL</span>
-        <span>AWS</span>
-        <span>Vercel / Netlify</span>
+        <span>Visual Studio</span>
+        <span>Figma</span>
+        <span>Notion</span>
+        <span>Velog</span>
       </div>
     </div>
   </div>
