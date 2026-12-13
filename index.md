@@ -84,7 +84,7 @@ title: Home
   </div>
   <div class="project-grid">
     <!-- Project 1: GrowUp -->
-    <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team6-CH4-Project', '_blank')" style="cursor: pointer;">
+    <div class="project-card" onclick="window.location.href='{{ '/projects/growup.html' | relative_url }}'" style="cursor: pointer;">
       <div class="project-card-image" style="background-image: url('{{ '/assets/images/growup.png' | relative_url }}'); background-size: cover; background-position: center;">
         <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.10 - 2026.11</span>
       </div>
@@ -102,7 +102,7 @@ title: Home
     </div>
 
     <!-- Project 2: Dead Hospital: Code Exit -->
-    <div class="project-card" onclick="window.open('https://github.com/NBcampUnrealTrack/10th-Team11-CH3-Project', '_blank')" style="cursor: pointer;">
+    <div class="project-card" onclick="window.location.href='{{ '/projects/dead-hospital.html' | relative_url }}'" style="cursor: pointer;">
       <div class="project-card-image" style="background-image: url('{{ '/assets/images/deadhospital.png' | relative_url }}'); background-size: cover; background-position: center;">
         <span style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.4); padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; color: #fff; backdrop-filter: blur(4px);">2026.09</span>
       </div>
